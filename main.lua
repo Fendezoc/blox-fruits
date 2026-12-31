@@ -21,7 +21,7 @@ do
 	if not _ENV.bomb_teleport_queue and type(queueteleport) == "function" then
 		_ENV.bomb_teleport_queue = true
 
-		local SourceCode = ("loadstring(game:HttpGet('%s'))()"):format(Versions[CURRENT_VERSION] or Versions.V3)
+		local SourceCode = ("loadstring(game:HttpGet('%s'))()"):format(Versions[CURRENT_VERSION] or Versions.V1)
 
 		pcall(queueteleport, SourceCode)
 	end
