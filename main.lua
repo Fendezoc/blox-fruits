@@ -1,3 +1,4 @@
+--[[nếu muốn dùng v2 thì đặt cái này ở đầu: getgenv().Version = "V2" ]]--
 local _ENV = (getgenv or getrenv or getfenv)()
 local CURRENT_VERSION = _ENV.Version or "V1"
 
